@@ -1,0 +1,26 @@
+{
+  "name": "socialpulse-chatbot",
+  "version": "1.0.0",
+  "description": "SocialPulse AI social media assistant with Gemini, conversation memory and model selection",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.145",
+    "ai": "^7.1.14",
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
